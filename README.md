@@ -430,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/anantttt1/Leetcode-Questions-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/anantttt1/Leetcode-Questions-/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1816-truncate-sentence](https://github.com/anantttt1/Leetcode-Questions-/tree/master/1816-truncate-sentence) |
+| [1844-replace-all-digits-with-characters](https://github.com/anantttt1/Leetcode-Questions-/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/anantttt1/Leetcode-Questions-/tree/master/2000-reverse-prefix-of-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/anantttt1/Leetcode-Questions-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anantttt1/Leetcode-Questions-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
