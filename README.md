@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -765,6 +766,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/anantttt1/Leetcode-Questions-/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/anantttt1/Leetcode-Questions-/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
