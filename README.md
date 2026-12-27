@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3871-count-commas-in-range-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
@@ -644,6 +646,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/anantttt1/Leetcode-Questions-/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
